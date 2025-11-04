@@ -991,6 +991,46 @@ IMPORTANT:
             </div>
           </div>
         )}
+
+        {/* Footer with Creator Info */}
+        <div className="absolute bottom-4 right-4 bg-white bg-opacity-90 rounded-lg p-3 text-xs text-gray-600 max-w-xs">
+          <div className="font-medium text-gray-800 mb-2">Created by FNMALIC</div>
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <span>🐙</span>
+              <a 
+                href="https://github.com/FNMALIC" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:text-blue-800 transition-colors"
+              >
+                GitHub
+              </a>
+            </div>
+            <div className="flex items-center gap-2">
+              <span>💼</span>
+              <a 
+                href="https://www.linkedin.com/in/fonkou-nixon-832925229/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:text-blue-800 transition-colors"
+              >
+                LinkedIn
+              </a>
+            </div>
+            <div className="flex items-center gap-2">
+              <span>📱</span>
+              <a 
+                href="https://wa.me/237697122421" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-green-600 hover:text-green-800 transition-colors"
+              >
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );

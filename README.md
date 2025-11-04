@@ -36,7 +36,7 @@ An AI-powered 3D molecular visualization platform that brings chemistry to life 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/molecule-studio.git
+   git clone https://github.com/fnmalic/molecule-studio.git
    cd molecule-studio
    ```
 
@@ -145,13 +145,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **React** - For the component-based architecture
 - **Claude's Artifacts** - For the initial inspiration
 
-## 📞 Contact
 
-Created by [Your Name] - feel free to contact me!
+⭐ If you found this project helpful, please give it a star on GitHub!## 📞
+ Contact
 
-- LinkedIn: [Your LinkedIn Profile]
-- Twitter: [Your Twitter Handle]
-- Email: [Your Email]
+Created by **FNMALIC** - feel free to contact me!
+
+- 🐙 **GitHub**: [https://github.com/FNMALIC](https://github.com/FNMALIC)
+- 💼 **LinkedIn**: [Fonkou Nixon](https://www.linkedin.com/in/fonkou-nixon-832925229/)
+- 📱 **WhatsApp**: [+237 697 122 421](https://wa.me/237697122421)
 
 ---
 
